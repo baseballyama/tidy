@@ -34,8 +34,7 @@
 // - for Sass, which Prettier doesn't format: sass-formatter, which prettier-plugin-astro formats Sass with, and
 //   malva, dprint's;
 // - for Svelte: Prettier with prettier-plugin-svelte, bun fmt, oxfmt (with `svelte: true`), markup_fmt, and rsvelte,
-//   a Svelte toolchain in Rust on oxc. The first run of its command from this folder replaces the Node launcher with the
-//   native binary, so reading its version, below, comes before the timing;
+//   a Svelte toolchain in Rust on oxc;
 // - a naive formatter on @lukeed/html, as a floor for HTML in JavaScript.
 //
 // "all" is every corpus in one tree but Astro, which bun fmt only formats through Prettier, Sass, which neither
